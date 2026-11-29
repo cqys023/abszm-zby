@@ -10,6 +10,7 @@ vless://bfc58812-3a7a-43e8-b2f3-0b94bb862c02@104.16.242.133:80?encryption=none&s
 vless://bfc58812-3a7a-43e8-b2f3-0b94bb862c02@cf.877774.xyz:443?encryption=none&security=tls&sni=cfnew.feifanlib.com&fp=randomized&type=ws&host=cfnew.feifanlib.com&path=%2F%3Fed%3D2048#cfnew电信
 vless://bfc58812-3a7a-43e8-b2f3-0b94bb862c02@101.33.80.58:8443?encryption=none&security=tls&sni=cfnew.feifanlib.com&fp=randomized&allowInsecure=1&type=ws&host=cfnew.feifanlib.com&path=%2F%3Fed%3D2048#cfnew-KR1
 vless://bfc58812-3a7a-43e8-b2f3-0b94bb862c02@168.107.17.234:8443?encryption=none&security=tls&sni=cfnew.feifanlib.com&fp=randomized&allowInsecure=1&type=ws&host=cfnew.feifanlib.com&path=%2F%3Fed%3D2048#cfnew-KR2
+vless://bfc58812-3a7a-43e8-b2f3-0b94bb862c02@141.164.44.60:443?encryption=none&security=tls&sni=cfnew.feifanlib.com&fp=randomized&allowInsecure=1&type=ws&host=cfnew.feifanlib.com&path=%2F%3Fed%3D2048#cfnew-KR3
 vless://bfc58812-3a7a-43e8-b2f3-0b94bb862c02@saas.sin.fan:80?encryption=none&security=none&type=ws&host=cfnew.feifanlib.com&path=%2F%3Fed%3D2048#%E7%94%B5%E4%BF%A1saas
 
 
