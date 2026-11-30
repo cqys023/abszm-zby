@@ -1,5 +1,6 @@
 hysteria2://3175bf99-254e-4761-be99-4d42f826d100@64.49.28.108:19702/?sni=www.bing.com&alpn=h3&insecure=1#US1
 hysteria2://3175bf99-254e-4761-be99-4d42f826d100@[2602:faa8:206:2cee::1]:19702/?sni=www.bing.com&alpn=h3&insecure=1#US6
+vless://ecaa8eb8-63a2-4c41-8777-925cebc522be@turbo-waffle-g47v55w67x4whw4p4-8080.app.github.dev:443?encryption=none&security=tls&sni=turbo-waffle-g47v55w67x4whw4p4-8080.app.github.dev&allowInsecure=1&type=ws&path=%2Fvless#github
 hysteria2://58622e27-10a6-4373-9aac-5fac15540d6f@193.123.35.235:11539/?sni=www.bing.com&alpn=h3&insecure=1#hy2-HN
 hysteria2://58622e27-10a6-4373-9aac-5fac15540d6f@nl1.1card.cc:11539/?sni=www.bing.com&alpn=h3&insecure=1#hy2-HN2
 hysteria2://58622e27-10a6-4373-9aac-5fac15540d6f@nl1.deeprush.ai:11539/?sni=www.bing.com&alpn=h3&insecure=1#hy2-HN3
