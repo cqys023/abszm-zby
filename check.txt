@@ -81,6 +81,119 @@ http://221.7.175.154:8445/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="高清",金鹰卡通
 http://221.7.175.154:8445/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
 
+#EXTM3U
+#EXTINF:-1 group-title="高清2",CCTV-1
+http://112.92.129.58:9898/hls/18/index.m3u8
+#EXTINF:-1 group-title="高清2",CCTV-2
+http://112.92.129.58:9898/hls/19/index.m3u8
+#EXTINF:-1 group-title="高清2",CCTV-3
+http://112.92.129.58:9898/hls/20/index.m3u8
+#EXTINF:-1 group-title="高清2",CCTV-4
+http://112.92.129.58:9898/hls/21/index.m3u8
+#EXTINF:-1 group-title="高清2",CCTV-6
+http://112.92.129.58:9898/hls/24/index.m3u8
+#EXTINF:-1 group-title="高清2",CCTV-7
+http://112.92.129.58:9898/hls/25/index.m3u8
+#EXTINF:-1 group-title="高清2",CCTV-8
+http://112.92.129.58:9898/hls/26/index.m3u8
+#EXTINF:-1 group-title="高清2",CCTV-9
+http://112.92.129.58:9898/hls/27/index.m3u8
+#EXTINF:-1 group-title="高清2",CCTV-10
+http://112.92.129.58:9898/hls/28/index.m3u8
+#EXTINF:-1 group-title="高清2",CCTV-11
+http://112.92.129.58:9898/hls/29/index.m3u8
+#EXTINF:-1 group-title="高清2",CCTV-12
+http://112.92.129.58:9898/hls/30/index.m3u8
+#EXTINF:-1 group-title="高清2",CCTV-13
+http://112.92.129.58:9898/hls/31/index.m3u8
+#EXTINF:-1 group-title="高清2",CCTV-14
+http://112.92.129.58:9898/hls/32/index.m3u8
+#EXTINF:-1 group-title="高清2",CCTV-15
+http://112.92.129.58:9898/hls/33/index.m3u8
+#EXTINF:-1 group-title="高清2",CCTV-16
+http://112.92.129.58:9898/hls/127/index.m3u8
+#EXTINF:-1 group-title="高清2",CCTV-17
+http://112.92.129.58:9898/hls/34/index.m3u8
+#EXTINF:-1 group-title="高清2",CCTV-5+
+http://112.92.129.58:9898/hls/23/index.m3u8
+#EXTINF:-1 group-title="高清2",凤凰卫视中文台
+http://112.92.129.58:9898/hls/128/index.m3u8
+#EXTINF:-1 group-title="高清2",安徽卫视
+http://112.92.129.58:9898/hls/39/index.m3u8
+#EXTINF:-1 group-title="高清2",北京卫视
+http://112.92.129.58:9898/hls/37/index.m3u8
+#EXTINF:-1 group-title="高清2",重庆卫视
+http://112.92.129.58:9898/hls/44/index.m3u8
+#EXTINF:-1 group-title="高清2",东方卫视
+http://112.92.129.58:9898/hls/36/index.m3u8
+#EXTINF:-1 group-title="高清2",东南卫视
+http://112.92.129.58:9898/hls/101/index.m3u8
+#EXTINF:-1 group-title="高清2",广东卫视
+http://112.92.129.58:9898/hls/1/index.m3u8
+#EXTINF:-1 group-title="高清2",广西卫视
+http://112.92.129.58:9898/hls/64/index.m3u8
+#EXTINF:-1 group-title="高清2",贵州卫视
+http://112.92.129.58:9898/hls/49/index.m3u8
+#EXTINF:-1 group-title="高清2",河北卫视
+http://112.92.129.58:9898/hls/46/index.m3u8
+#EXTINF:-1 group-title="高清2",河南卫视
+http://112.92.129.58:9898/hls/66/index.m3u8
+#EXTINF:-1 group-title="高清2",黑龙江卫视
+http://112.92.129.58:9898/hls/42/index.m3u8
+#EXTINF:-1 group-title="高清2",湖北卫视
+http://112.92.129.58:9898/hls/40/index.m3u8
+#EXTINF:-1 group-title="高清2",湖南卫视
+http://112.92.129.58:9898/hls/35/index.m3u8
+#EXTINF:-1 group-title="高清2",江苏卫视
+http://112.92.129.58:9898/hls/38/index.m3u8
+#EXTINF:-1 group-title="高清2",江西卫视
+http://112.92.129.58:9898/hls/48/index.m3u8
+#EXTINF:-1 group-title="高清2",吉林卫视
+http://112.92.129.58:9898/hls/58/index.m3u8
+#EXTINF:-1 group-title="高清2",辽宁卫视
+http://112.92.129.58:9898/hls/45/index.m3u8
+#EXTINF:-1 group-title="高清2",内蒙古卫视
+http://112.92.129.58:9898/hls/151/index.m3u8
+#EXTINF:-1 group-title="高清2",宁夏卫视
+http://112.92.129.58:9898/hls/68/index.m3u8
+#EXTINF:-1 group-title="高清2",山东卫视
+http://112.92.129.58:9898/hls/41/index.m3u8
+#EXTINF:-1 group-title="高清2",陕西卫视
+http://112.92.129.58:9898/hls/57/index.m3u8
+#EXTINF:-1 group-title="高清2",深圳卫视
+http://112.92.129.58:9898/hls/16/index.m3u8
+#EXTINF:-1 group-title="高清2",四川卫视
+http://112.92.129.58:9898/hls/47/index.m3u8
+#EXTINF:-1 group-title="高清2",天津卫视
+http://112.92.129.58:9898/hls/43/index.m3u8
+#EXTINF:-1 group-title="高清2",西藏卫视
+http://112.92.129.58:9898/hls/65/index.m3u8
+#EXTINF:-1 group-title="高清2",❤️浙江卫视
+http://112.92.129.58:9898/hls/55/index.m3u8
+#EXTINF:-1 group-title="高清2",第一剧场
+http://112.92.129.58:9898/hls/116/index.m3u8
+#EXTINF:-1 group-title="高清2",风云剧场
+http://112.92.129.58:9898/hls/115/index.m3u8
+#EXTINF:-1 group-title="高清2",风云音乐
+http://112.92.129.58:9898/hls/112/index.m3u8
+#EXTINF:-1 group-title="高清2",风云足球
+http://112.92.129.58:9898/hls/114/index.m3u8
+#EXTINF:-1 group-title="高清2",央视台球
+http://112.92.129.58:9898/hls/117/index.m3u8
+#EXTINF:-1 group-title="高清2",怀旧剧场
+http://112.92.129.58:9898/hls/113/index.m3u8
+#EXTINF:-1 group-title="高清2",老故事
+http://112.92.129.58:9898/hls/136/index.m3u8
+#EXTINF:-1 group-title="高清2",嘉佳卡通
+http://112.92.129.58:9898/hls/12/index.m3u8
+#EXTINF:-1 group-title="高清2",🇭🇰翡翠台
+http://112.92.129.58:9898/hls/91/index.m3u8
+#EXTINF:-1 group-title="高清2",🇭🇰明珠台
+http://112.92.129.58:9898/hls/110/index.m3u8
+#EXTINF:-1 group-title="高清2",🇲🇴澳视澳门台
+http://112.92.129.58:9898/hls/135/index.m3u8
+
+
 
 #EXTM3U
 #EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://live.404003.xyz/LOGO/CCTV-1.png" group-title="转播",CCTV-1
