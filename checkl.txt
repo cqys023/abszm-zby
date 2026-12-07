@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 group-title="mytv",CCTV-1
-http://175.169.113.102:1234/608807420
+https://my9.ltd/tv/migu/?pid=608807420
 #EXTINF:-1 group-title="mytv",CCTV-2
 http://xymm.1000s.dpdns.org:8767/cctv2.m3u8
 #EXTINF:-1 group-title="mytv",CCTV-3
