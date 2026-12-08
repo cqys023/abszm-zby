@@ -342,6 +342,91 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JINYING/G_JINYING.m3u8
 #EXTINF:-1 group-title="高清3",哈哈炫动
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XUANDONG/G_XUANDONG.m3u8
 
+#EXTM3U
+#EXTINF:-1 group-title="高清4",CCTV-1
+http://8.134.101.151/cctvnews.php?id=cctv1
+#EXTINF:-1 group-title="高清4",CCTV-1
+http://8.134.101.151/cctv1
+#EXTINF:-1 group-title="高清4",CCTV-2
+http://8.134.101.151/cctvnews.php?id=cctv2
+#EXTINF:-1 group-title="高清4",CCTV-2
+http://8.134.101.151/cctv2
+#EXTINF:-1 group-title="高清4",CCTV-3
+http://8.134.101.151/cctv3
+#EXTINF:-1 group-title="高清4",CCTV-4
+http://8.134.101.151/cctv4
+#EXTINF:-1 group-title="高清4",CCTV-4K
+http://8.134.101.151/cctv4k
+#EXTINF:-1 group-title="高清4",CCTV-5
+http://8.134.101.151/cctv5
+#EXTINF:-1 group-title="高清4",CCTV-5+
+http://8.134.101.151/cctv5p
+#EXTINF:-1 group-title="高清4",CCTV-6
+http://8.134.101.151/cctv6
+#EXTINF:-1 group-title="高清4",CCTV-7
+http://8.134.101.151/cctv7
+#EXTINF:-1 group-title="高清4",CCTV-8
+http://8.134.101.151/cctv8
+#EXTINF:-1 group-title="高清4",CCTV-9
+http://8.134.101.151/cctv9
+#EXTINF:-1 group-title="高清4",CCTV-10
+http://8.134.101.151/cctv10
+#EXTINF:-1 group-title="高清4",CCTV-11
+http://8.134.101.151/cctv11
+#EXTINF:-1 group-title="高清4",CCTV-12
+http://8.134.101.151/cctv12
+#EXTINF:-1 group-title="高清4",CCTV-13
+http://8.134.101.151/cctv13
+#EXTINF:-1 group-title="高清4",CCTV-14
+http://8.134.101.151/cctv14
+#EXTINF:-1 group-title="高清4",CCTV-15
+http://8.134.101.151/cctv15
+#EXTINF:-1 group-title="高清4",CCTV-16
+http://8.134.101.151/cctv16
+#EXTINF:-1 group-title="高清4",CCTV-17
+http://8.134.101.151/cctv17
+#EXTINF:-1 group-title="高清4",香港卫视
+http://8.134.101.151/hks
+#EXTINF:-1 group-title="高清4",安徽卫视
+http://8.134.101.151/anhui
+#EXTINF:-1 group-title="高清4",重庆卫视
+http://8.134.101.151/chongqing
+#EXTINF:-1 group-title="高清4",东南卫视
+http://8.134.101.151/dongnan
+#EXTINF:-1 group-title="高清4",甘肃卫视
+http://8.134.101.151/gansu
+#EXTINF:-1 group-title="高清4",贵州卫视
+http://8.134.101.151/guizhou
+#EXTINF:-1 group-title="高清4",海南卫视
+http://8.134.101.151/hainan
+#EXTINF:-1 group-title="高清4",辽宁卫视
+http://8.134.101.151/liaoning
+#EXTINF:-1 group-title="高清4",宁夏卫视
+http://8.134.101.151/ningxia
+#EXTINF:-1 group-title="高清4",山东卫视
+http://8.134.101.151/shandong
+#EXTINF:-1 group-title="高清4",陕西卫视
+http://8.134.101.151/shaanxi
+#EXTINF:-1 group-title="高清4",深圳卫视
+http://8.134.101.151/shenzhen
+#EXTINF:-1 group-title="高清4",四川卫视
+http://8.134.101.151/sichuan
+#EXTINF:-1 group-title="高清4",新疆卫视
+http://8.134.101.151/xinjiang
+#EXTINF:-1 group-title="高清4",云南卫视
+http://8.134.101.151/yunnan
+#EXTINF:-1 group-title="高清4",发现之旅
+http://8.134.101.151/fxzl
+#EXTINF:-1 group-title="高清4",老故事
+http://8.134.101.151/lgs
+#EXTINF:-1 group-title="高清4",中学生
+http://8.134.101.151/zxs
+#EXTINF:-1 group-title="高清4",优漫卡通
+http://8.134.101.151/ymkt
+#EXTINF:-1 group-title="高清4",NewTV武搏世界
+http://8.134.101.151/wssj
+#EXTINF:-1 group-title="高清4",台湾台视主频
+http://8.134.101.151/ttvnews
 
 
 #EXTM3U
