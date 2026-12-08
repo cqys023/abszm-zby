@@ -1,6 +1,46 @@
 #EXTM3U
 #EXTINF:-1 group-title="CCTV5+" tvg-name="CCTV5+" tvg-logo="https://epg.112114.xyz/logo/CCTV5+.png" epg-url="https://123.tv1288.xyz/2026.xml",CCTV5+
 http://223.112.114.228:50080/newlive/live/hls/180/live.m3u8
+
+#EXTM3U
+#EXTINF:-1 group-title="央视高清",CCTV-1
+http://173.208.234.146/live/cctv1.m3u8
+#EXTINF:-1 group-title="央视高清",CCTV-2
+http://173.208.234.146/live/cctv2.m3u8
+#EXTINF:-1 group-title="央视高清",CCTV-3
+http://173.208.234.146/live/cctv3.m3u8
+#EXTINF:-1 group-title="央视高清",CCTV-4
+http://173.208.234.146/live/cctv4.m3u8
+#EXTINF:-1 group-title="央视高清",CCTV-5
+http://173.208.234.146/live/cctv5.m3u8
+#EXTINF:-1 group-title="央视高清",CCTV-5+
+http://173.208.234.146/live/cctv5p.m3u8
+#EXTINF:-1 group-title="央视高清",CCTV-6
+http://173.208.234.146/live/cctv6.m3u8
+#EXTINF:-1 group-title="央视高清",CCTV-7
+http://173.208.234.146/live/cctv7.m3u8
+#EXTINF:-1 group-title="央视高清",CCTV-8
+http://173.208.234.146/live/cctv8.m3u8
+#EXTINF:-1 group-title="央视高清",CCTV-9
+http://173.208.234.146/live/cctv9.m3u8
+#EXTINF:-1 group-title="央视高清",CCTV-10
+http://173.208.234.146/live/cctv10.m3u8
+#EXTINF:-1 group-title="央视高清",CCTV-11
+http://173.208.234.146/live/cctv11.m3u8
+#EXTINF:-1 group-title="央视高清",CCTV-12
+http://173.208.234.146/live/cctv12.m3u8
+#EXTINF:-1 group-title="央视高清",CCTV-13
+http://173.208.234.146/live/cctv13.m3u8
+#EXTINF:-1 group-title="央视高清",CCTV-14
+http://173.208.234.146/live/cctv14.m3u8
+#EXTINF:-1 group-title="央视高清",CCTV-15
+http://173.208.234.146/live/cctv15.m3u8
+#EXTINF:-1 group-title="央视高清",CCTV-16
+http://173.208.234.146/live/cctv16.m3u8
+#EXTINF:-1 group-title="央视高清",CCTV-17
+http://173.208.234.146/live/cctv17.m3u8
+
+
 #EXTM3U
 #EXTINF:-1 group-title="高清",CCTV-1
 http://221.7.175.154:8445/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
