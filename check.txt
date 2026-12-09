@@ -516,6 +516,116 @@ http://nas.sphinger.cn:11012/rtp/239.3.1.114:3004
 http://nas.sphinger.cn:11012/rtp/239.3.1.137:8036
 
 #EXTM3U
+#EXTINF:-1 group-title="转播2",CCTV-1
+http://h.ariada.tech:2678/udp/239.21.1.120:5002
+#EXTINF:-1 group-title="转播2",CCTV-2
+http://h.ariada.tech:2678/udp/239.21.1.151:5002
+#EXTINF:-1 group-title="转播2",CCTV-3
+http://h.ariada.tech:2678/udp/239.21.2.45:5002
+#EXTINF:-1 group-title="转播2",CCTV-4
+http://h.ariada.tech:2678/udp/239.21.1.154:5002
+#EXTINF:-1 group-title="转播2",CCTV-4
+http://h.ariada.tech:2678/udp/239.21.2.29:5002
+#EXTINF:-1 group-title="转播2",CCTV-4
+http://h.ariada.tech:2678/udp/239.21.2.28:5002
+#EXTINF:-1 group-title="转播2",CCTV-5
+http://h.ariada.tech:2678/udp/239.21.2.46:5002
+#EXTINF:-1 group-title="转播2",CCTV-6
+http://h.ariada.tech:2678/udp/239.21.2.47:5002
+#EXTINF:-1 group-title="转播2",CCTV-8
+http://h.ariada.tech:2678/udp/239.21.2.48:5002
+#EXTINF:-1 group-title="转播2",CCTV-9
+http://h.ariada.tech:2678/udp/239.21.1.153:5002
+#EXTINF:-1 group-title="转播2",CCTV-10
+http://h.ariada.tech:2678/udp/239.21.1.155:5002
+#EXTINF:-1 group-title="转播2",CCTV-11
+http://h.ariada.tech:2678/udp/239.21.2.2:5002
+#EXTINF:-1 group-title="转播2",CCTV-12
+http://h.ariada.tech:2678/udp/239.21.1.156:5002
+#EXTINF:-1 group-title="转播2",CCTV-14
+http://h.ariada.tech:2678/udp/239.21.1.157:5002
+#EXTINF:-1 group-title="转播2",CCTV-15
+http://h.ariada.tech:2678/udp/239.21.2.4:5002
+#EXTINF:-1 group-title="转播2",CCTV-17
+http://h.ariada.tech:2678/udp/239.21.1.186:5002
+#EXTINF:-1 group-title="转播2",CCTV-5+
+http://h.ariada.tech:2678/udp/239.21.1.142:5002
+#EXTINF:-1 group-title="转播2",CCTV-4K
+http://h.ariada.tech:2678/udp/239.21.2.152:5002
+#EXTINF:-1 group-title="转播2",安徽卫视
+http://h.ariada.tech:2678/udp/239.21.1.159:5002
+#EXTINF:-1 group-title="转播2",北京卫视
+http://h.ariada.tech:2678/udp/239.21.2.172:5002
+#EXTINF:-1 group-title="转播2",北京卫视
+http://h.ariada.tech:2678/udp/239.21.1.88:5002
+#EXTINF:-1 group-title="转播2",重庆卫视
+http://h.ariada.tech:2678/udp/239.21.1.233:5002
+#EXTINF:-1 group-title="转播2",东方卫视
+http://h.ariada.tech:2678/udp/239.21.2.184:5002
+#EXTINF:-1 group-title="转播2",东方卫视
+http://h.ariada.tech:2678/udp/239.21.1.111:5002
+#EXTINF:-1 group-title="转播2",东南卫视
+http://h.ariada.tech:2678/udp/239.21.1.113:5002
+#EXTINF:-1 group-title="转播2",甘肃卫视
+http://h.ariada.tech:2678/udp/239.21.2.22:5002
+#EXTINF:-1 group-title="转播2",广东卫视
+http://h.ariada.tech:2678/udp/239.21.2.173:5002
+#EXTINF:-1 group-title="转播2",广东卫视
+http://h.ariada.tech:2678/udp/239.21.1.92:5002
+#EXTINF:-1 group-title="转播2",广西卫视
+http://h.ariada.tech:2678/udp/239.21.2.87:5002
+#EXTINF:-1 group-title="转播2",贵州卫视
+http://h.ariada.tech:2678/udp/239.21.1.166:5002
+#EXTINF:-1 group-title="转播2",海南卫视
+http://h.ariada.tech:2678/udp/239.21.2.14:5002
+#EXTINF:-1 group-title="转播2",河北卫视
+http://h.ariada.tech:2678/udp/239.21.1.168:5002
+#EXTINF:-1 group-title="转播2",河南卫视
+http://h.ariada.tech:2678/udp/239.21.2.37:5002
+#EXTINF:-1 group-title="转播2",黑龙江卫视
+http://h.ariada.tech:2678/udp/239.21.1.91:5002
+#EXTINF:-1 group-title="转播2",湖北卫视
+http://h.ariada.tech:2678/udp/239.21.1.163:5002
+#EXTINF:-1 group-title="转播2",湖南卫视
+http://h.ariada.tech:2678/udp/239.21.2.181:5002
+#EXTINF:-1 group-title="转播2",湖南卫视
+http://h.ariada.tech:2678/udp/239.21.1.158:5002
+#EXTINF:-1 group-title="转播2",江苏卫视
+http://h.ariada.tech:2678/udp/239.21.2.183:5002
+#EXTINF:-1 group-title="转播2",江苏卫视
+http://h.ariada.tech:2678/udp/239.21.1.89:5002
+#EXTINF:-1 group-title="转播2",江西卫视
+http://h.ariada.tech:2678/udp/239.21.1.167:5002
+#EXTINF:-1 group-title="转播2",吉林卫视
+http://h.ariada.tech:2678/udp/239.21.2.49:5002
+#EXTINF:-1 group-title="转播2",辽宁卫视
+http://h.ariada.tech:2678/udp/239.21.1.164:5002
+#EXTINF:-1 group-title="转播2",青海卫视
+http://h.ariada.tech:2678/udp/239.21.2.85:5002
+#EXTINF:-1 group-title="转播2",山东卫视
+http://h.ariada.tech:2678/udp/239.21.2.179:5002
+#EXTINF:-1 group-title="转播2",山东卫视
+http://h.ariada.tech:2678/udp/239.21.1.87:5002
+#EXTINF:-1 group-title="转播2",深圳卫视
+http://h.ariada.tech:2678/udp/239.21.2.174:5002
+#EXTINF:-1 group-title="转播2",深圳卫视
+http://h.ariada.tech:2678/udp/239.21.1.93:5002
+#EXTINF:-1 group-title="转播2",四川卫视
+http://h.ariada.tech:2678/udp/239.21.2.185:5002
+#EXTINF:-1 group-title="转播2",四川卫视
+http://h.ariada.tech:2678/udp/239.21.2.15:5002
+#EXTINF:-1 group-title="转播2",天津卫视
+http://h.ariada.tech:2678/udp/239.21.1.165:5002
+#EXTINF:-1 group-title="转播2",云南卫视
+http://h.ariada.tech:2678/udp/239.21.2.86:5002
+#EXTINF:-1 group-title="转播2",❤️浙江卫视
+http://h.ariada.tech:2678/udp/239.21.2.182:5002
+#EXTINF:-1 group-title="转播2",❤️浙江卫视
+http://h.ariada.tech:2678/udp/239.21.1.90:5002
+
+
+
+#EXTM3U
 #EXTINF:-1 group-title="港澳台2",民视
 rtmp://f13h.mine.nu/sat/tv051
 #EXTINF:-1 group-title="港澳台2",中视
