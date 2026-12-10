@@ -1,6 +1,7 @@
 hysteria2://3175bf99-254e-4761-be99-4d42f826d100@64.49.28.108:19702/?sni=www.bing.com&alpn=h3&insecure=1#US1
 hysteria2://3175bf99-254e-4761-be99-4d42f826d100@[2602:faa8:206:2cee::1]:19702/?sni=www.bing.com&alpn=h3&insecure=1#US6
 hysteria2://6859807721@23.82.99.187:48995/?sni=www.bing.com&alpn=h3&insecure=1#US2
+hysteria2://6859807721@[2605:fe80:2b:106:1c00:7bff:fe00:394]:48995/?sni=www.bing.com&alpn=h3&insecure=1#US2-6
 vless://2bebc74c-daac-4c40-9928-ab2f72dce384@cf.877774.xyz:443?encryption=none&security=tls&sni=vercel.feifanlib.com&fp=chrome&type=ws&host=vercel.feifanlib.com&path=%2F2bebc74c#Vercel-SG-Amazon.com
 vless://bfc58812-3a7a-43e8-b2f3-0b94bb862c02@104.16.242.147:80?encryption=none&security=none&type=ws&host=cfnew.feifanlib.com&path=%2F%3Fed%3D2048#%E7%A7%BB%E5%8A%A8-HKG-08
 vless://bfc58812-3a7a-43e8-b2f3-0b94bb862c02@104.16.242.133:80?encryption=none&security=none&type=ws&host=cfnew.feifanlib.com&path=%2F%3Fed%3D2048#%E7%A7%BB%E5%8A%A8-HKG-06
