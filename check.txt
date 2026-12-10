@@ -428,6 +428,89 @@ http://8.134.101.151/wssj
 #EXTINF:-1 group-title="高清4",台湾台视主频
 http://8.134.101.151/ttvnews
 
+#EXTM3U
+#EXTINF:-1 group-title="高清5",CCTV-1
+http://8.134.101.151/cctvnews.php?id=cctv1
+#EXTINF:-1 group-title="高清5",CCTV-2
+http://8.134.101.151/cctvnews.php?id=cctv2
+#EXTINF:-1 group-title="高清5",CCTV-3
+http://8.134.101.151/cctvnews.php?id=cctv3
+#EXTINF:-1 group-title="高清5",CCTV-4
+http://8.134.101.151/cctvnews.php?id=cctv4
+#EXTINF:-1 group-title="高清5",CCTV-4K
+http://8.134.101.151/cctvnews.php?id=cctv4k
+#EXTINF:-1 group-title="高清5",CCTV-5
+http://8.134.101.151/cctvnews.php?id=cctv5
+#EXTINF:-1 group-title="高清5",CCTV-5+
+http://8.134.101.151/cctvnews.php?id=cctv5p
+#EXTINF:-1 group-title="高清5",CCTV-6
+http://8.134.101.151/cctvnews.php?id=cctv6
+#EXTINF:-1 group-title="高清5",CCTV-7
+http://8.134.101.151/cctvnews.php?id=cctv7
+#EXTINF:-1 group-title="高清5",CCTV-8
+http://8.134.101.151/cctvnews.php?id=cctv8
+#EXTINF:-1 group-title="高清5",CCTV-9
+http://8.134.101.151/cctvnews.php?id=cctv9
+#EXTINF:-1 group-title="高清5",CCTV-10
+http://8.134.101.151/cctvnews.php?id=cctv10
+#EXTINF:-1 group-title="高清5",CCTV-11
+http://8.134.101.151/cctvnews.php?id=cctv11
+#EXTINF:-1 group-title="高清5",CCTV-12
+http://8.134.101.151/cctvnews.php?id=cctv12
+#EXTINF:-1 group-title="高清5",CCTV-13
+http://8.134.101.151/cctvnews.php?id=cctv13
+#EXTINF:-1 group-title="高清5",CCTV-14
+http://8.134.101.151/cctvnews.php?id=cctv14
+#EXTINF:-1 group-title="高清5",CCTV-15
+http://8.134.101.151/cctvnews.php?id=cctv15
+#EXTINF:-1 group-title="高清5",CCTV-16
+http://8.134.101.151/cctvnews.php?id=cctv16
+#EXTINF:-1 group-title="高清5",CCTV-17
+http://8.134.101.151/cctvnews.php?id=cctv17
+#EXTINF:-1 group-title="高清5",香港卫视
+http://8.134.101.151/cctvnews.php?id=hks
+#EXTINF:-1 group-title="高清5",安徽卫视
+http://8.134.101.151/cctvnews.php?id=anhui
+#EXTINF:-1 group-title="高清5",重庆卫视
+http://8.134.101.151/cctvnews.php?id=chongqing
+#EXTINF:-1 group-title="高清5",东南卫视
+http://8.134.101.151/cctvnews.php?id=dongnan
+#EXTINF:-1 group-title="高清5",甘肃卫视
+http://8.134.101.151/cctvnews.php?id=gansu
+#EXTINF:-1 group-title="高清5",贵州卫视
+http://8.134.101.151/cctvnews.php?id=guizhou
+#EXTINF:-1 group-title="高清5",海南卫视
+http://8.134.101.151/cctvnews.php?id=hainan
+#EXTINF:-1 group-title="高清5",辽宁卫视
+http://8.134.101.151/cctvnews.php?id=liaoning
+#EXTINF:-1 group-title="高清5",宁夏卫视
+http://8.134.101.151/cctvnews.php?id=ningxia
+#EXTINF:-1 group-title="高清5",山东卫视
+http://8.134.101.151/cctvnews.php?id=shandong
+#EXTINF:-1 group-title="高清5",陕西卫视
+http://8.134.101.151/cctvnews.php?id=shaanxi
+#EXTINF:-1 group-title="高清5",深圳卫视
+http://8.134.101.151/cctvnews.php?id=shenzhen
+#EXTINF:-1 group-title="高清5",四川卫视
+http://8.134.101.151/cctvnews.php?id=sichuan
+#EXTINF:-1 group-title="高清5",新疆卫视
+http://8.134.101.151/cctvnews.php?id=xinjiang
+#EXTINF:-1 group-title="高清5",云南卫视
+http://8.134.101.151/cctvnews.php?id=yunnan
+#EXTINF:-1 group-title="高清5",发现之旅
+http://8.134.101.151/cctvnews.php?id=fxzl
+#EXTINF:-1 group-title="高清5",老故事
+http://8.134.101.151/cctvnews.php?id=lgs
+#EXTINF:-1 group-title="高清5",中学生
+http://8.134.101.151/cctvnews.php?id=zxs
+#EXTINF:-1 group-title="高清5",优漫卡通
+http://8.134.101.151/cctvnews.php?id=ymkt
+#EXTINF:-1 group-title="高清5",NewTV武搏世界
+http://8.134.101.151/cctvnews.php?id=wssj
+#EXTINF:-1 group-title="高清5",台湾台视主频
+http://8.134.101.151/cctvnews.php?id=ttvnews
+
+
 
 #EXTM3U
 #EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://live.404003.xyz/LOGO/CCTV-1.png" group-title="转播",CCTV-1
